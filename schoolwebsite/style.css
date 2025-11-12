@@ -1,0 +1,323 @@
+ /* My nav code where menus align left
+nav a{
+
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    margin-right: 70px;
+    padding: 15px;
+}
+
+
+nav a:hover{
+    background-color: darkblue;
+}
+
+nav{
+    display: flex;
+    justify-content: right;
+    background-color: rgb(146, 146, 244);
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    top: 0;
+} */
+
+
+/*School website background for landing page */
+*{
+    margin: 0;
+    padding: 0;
+
+}
+/* HERO SECTION */
+.header{
+    min-height: 100vh;
+    width: 100%;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)),url(images/reservoir-50681.jpg);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+/* end of background */
+
+/* nav menu with beautiful over effect */
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img{
+    width: 150px;
+}
+
+.nav-links{
+    flex: 1;
+    text-align: right;
+}
+
+.nav-links ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+
+.nav-links ul li a{
+    color: white;
+    text-decoration: none;
+    font-family: Arial;
+    font-size: 13px;
+    font-weight: bold;
+}
+/* beautiful hover effect */
+.nav-links ul li::after{
+    content: '';
+    width: 0%;  
+    height: 2px;
+    background: #f44336;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+
+}
+
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+/* end of hover effect */
+/* end of nav menu */
+
+
+/* text area */
+
+.text-area{
+    width: 90% ;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center; /*bringing block of words to center */
+}
+
+.text-area h1{
+    font-size: 52px;
+}
+.text-area p{
+    margin: 10px 0 40px;
+    color: white;
+}
+
+.hero-btn{
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 12px 34px;
+    font-size: 15px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+}
+.hero-btn:hover{
+    border: 1px solid #f44336;
+    background-color: #f44336;
+    transition: 1s;
+}
+
+
+
+/* MAKING YOUR WEBPAGE RESPONSIVE ON SMALLER DEVICE */
+nav .fa{
+    display: none;
+/* not to show icons on large screen size */
+}
+
+
+   /* media query for hero page */
+@media(max-width:700px){
+    .text-area h1{
+        font-size: 20px;
+        /* to make the h1 smaller in small devices */
+    }
+    
+    .nav-links ul li{
+        display: block;
+        /* to align the nav in vertical in small devices */
+    }
+
+    .nav-links{
+        position: absolute;
+        background: skyblue;
+        height: 100vh;
+        width: 170px;
+        top: 0;
+        right: -200px; /*to hide your menu ,use right:0px to make it show*/
+        text-align: left;
+        z-index: 2;
+        transition: 1s;
+        /* making the background of the vertical nav which appears on the small devices */
+
+    }
+
+    nav .fa{
+        display: block;
+        color: #fff !important;
+        max-width: 10px;
+        font-size: 22px;
+        padding: 10px;
+        /*the fontawesome icon styling  */
+    }
+    
+    .nav-links ul{
+        padding: 30px;
+        /* gives all the list padding */
+    }
+}
+    /* end of hero media query */
+/* END OF HERO SECTION */
+
+
+
+
+
+
+/* COURSE SECTION */
+.course{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+}
+
+h1{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+p{
+    color: #777;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+
+}
+
+/* grid section */
+.row {
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.course-col{
+    flex-basis: 31%;
+    background: #fff3f3;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.5s;
+}
+
+h3{
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+/* box shadow hover effeft */
+.course-col:hover {
+    box-shadow: 0 0 20px 0px rgba(0,0,0,0.2);
+
+}
+
+/* media query to make the colums responsive on small device */
+@media(max-width:700px){
+    .row{
+        flex-direction: column;
+    }
+}
+
+/* END OF COURSE SECTION */
+
+
+
+
+/* CAMPUS SECTION */
+.campus{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+p{
+    color: #777;
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+
+}
+
+/* grid section */
+.campus-col{
+    flex-basis: 32%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+}
+
+.campus-col img{
+    width: 90%;
+    height: 440px;
+    border-radius: 10px;
+}
+
+.layer{
+    background:rgba(transparent);
+    height: 100%;
+    width: 85%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    margin-left: 29px;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.layer:hover{
+    background:rgba(226,0,0,0.7) ;
+}
+
+.layer h3{
+    width: 100%;
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    bottom: 0;
+    left: 50%;
+    transform: translate(-50%);
+    position: absolute;
+    opacity: 0; /*hides the text*/
+    transition: 0.5s;/* makes the text goes up and down*/
+}
+
+.layer:hover h3{
+    bottom: 49%;
+    opacity: 1;/*shows the  text when hover*/
+}
+
+/* end of grid section */
+/* END OF CAMPUS SECTION */

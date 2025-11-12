@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Volunteer</title>
+
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg,rgb(223, 245, 248),blue);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .card {
+            max-width: 500px;
+            margin: 50px auto;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .header{
+            background: #618bff;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        .content{
+            padding: 25px 30px;
+            text-align: center;
+
+        }
+
+        .content h2 {
+            color: #6181ff;
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+
+        .form-section {
+            background-color: #fcefee;
+            padding:30px ;
+            border-top: 2px solid  #6181ff;
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        input,select {
+            margin-bottom: 15px;
+            padding: 12px;
+            border: 2px solid  #6181ff;
+            border-radius: 8px;
+            font-size: 1em;
+        }
+
+        input [type="submit"]{
+            background-color:  #6181ff;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        input[type="submit"]{
+            background-color:  #6181ff;
+        }
+
+        footer{
+            text-align: center;
+            padding:15px;
+            color:#fff;
+            font-size: 0.9em;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- Header Section -->
+        <div class="header">
+        <h1>Join Us as a Volunteer!</h1>
+        </div>
+
+        <!-- Content Section -->
+         <div class="content">
+            <h2>Philanthropy Outreach Project</h2>
+                
+            <p>We are looking for a passionate and kind-hearted individuals<br> 
+                to join us in making a difference!
+            </p>
+
+            <p>
+                This Project is aimed at helping underserved communities through<br>
+                food drives, clothing donations, and educational support.
+            </p>
+
+            <p>
+                Date: Sunday September 10,2025<br>
+                Time: 10:00pm - 4:00pm<br>
+                Location: City Hall,Osogbo,Osun State<br>
+            </p>
+            
+         </div>
+         
+         <!-- Form Section -->
+            <div class="form-section">
+                <h2 style="text-align: center;color:  #6181ff;">Sign Up to Volunteer!</h2>
+                <form  action="https://sdgs.un.org/goals/goal1" method="get" target="_blank" class="invite-form">
+                    <label for="name">Your Name :</label>
+                    <input type="text" id="name" name="name" required placeholder="Enter Your Name">
+
+                    <label for="age">Your Age :</label>
+                    <input type="number" id="age" name="age" required placeholder="Enter Your Age">
+
+                    <label for="email">Your Email Address :</label>
+                    <input type="email" id="email" name="email" required placeholder="Enter your Email Address">
+
+                    <label for="tel">Your Phone Number :</label>
+                    <input type="number" id="tel" name="tel" required placeholder="Enter your phone number">
+
+                    <select required>
+                        <option value="?">How would you like to help?</option>
+                        <option value="food"> Food Distribution</option>
+                        <option value="cloth">Clothing Donation</option>
+                        <option value="education">Educational Support</option>
+                        <option value="anything">Anywhere I'am Needed</option>
+                    </select>
+
+                    <input type="submit" value="Join the project">
+                </form>
+            </div>
+    </div>
+
+    <!-- Footer Section -->
+     <footer>
+        Spread ❤️through Service | Philanthropy Project 2025
+     </footer>
+</body>
+</html>

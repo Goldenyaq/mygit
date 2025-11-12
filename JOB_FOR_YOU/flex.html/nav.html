@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigational bar</title>
+
+    <style>
+        body{
+            min-width: 150vh;
+        }
+        nav{
+            background-color:navy;
+            padding: 10px;
+            
+        }
+        
+        li{
+            display: inline;
+            
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            font-size: 15px;
+            padding: 15px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            
+        
+        }
+        h1{
+            color: white;
+            display: inline;
+            margin-right: 80px;
+        }
+
+        h1 span{
+            color: cornflowerblue;
+
+                
+            
+        }
+
+        input{
+            width: 15%;
+            height: 30px;
+            background-color: rgb(8, 8, 138);
+            border-color: rgb(220, 205, 205);
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+            font-size: medium;
+            color: rgba(255, 255, 255, .7);
+            padding: 10px;
+;
+            
+        }
+
+        .hover{
+            color: rgba(255, 255, 255, .7);
+        }
+
+        .hover:hover{
+            color: white;
+        }
+
+        img{
+
+            display: inline-block;
+            width: 150px;
+            
+            
+    
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        
+        <ul>
+           <!-- <li><h1>BOOTSTRAP<span>MADE</span></h1></li> -->
+            <img src="bootlogo.png" alt="logo">
+           <li><a href="#">Home</a></li> 
+           <li><a href="#">Template</a></li>
+           <li><a href="#" class="hover">Bootstrap Builder</a></li>
+           <li><a href="#" class="hover">Licence</a></li>
+           <li> <a href="#" hover class="hover">Contact</a></li>
+           <li><a href="#" class="hover">Members</a></li>
+           <input type="search" placeholder="Search">
+        </ul>
+    
+    </nav>
+</body>
+</html>

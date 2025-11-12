@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.css">
+
+    <style>
+        body{
+            background-color: skyblue;
+        }
+        .container{
+            background-color: white;
+        }
+
+        .result{
+            height: 300px;
+            background-color: white;
+            display: none;
+        }
+
+
+
+    </style>
+</head>
+<body class="d-flex">
+    <div class="container w-25 mt-5 py-5 px-5">
+        <h1 class="text-center">Result Estimator</h1>
+        <p class="text-center">Enter the score for each of your subject</p>
+
+            <div class="my-2">
+                <label for="">Mathematics</label>
+                <input type="number" class="form-control" max="100" min="1" id="math">
+            </div>
+
+            <div class="my-2">
+                <label for="">English</label>
+                <input type="number" class="form-control" max="100" min="" id="eng">
+            </div>
+
+            <div class="my-2">
+                <label for="">Chemistry</label>
+                <input type="number" class="form-control" max="100" min="" id="chem">
+            </div>
+
+            <div class="my-2">
+                <label for="">Biology</label>
+                <input type="number" class="form-control" max="100" min="" id="bio">
+            </div>
+
+            <div class="my-2">
+                <label for="">Agricultural Science</label>
+                <input type="number" class="form-control" max="100" min="" id="agric">
+            </div>
+
+            <div class="my-2">
+                <label for="">Economics</label>
+                <input type="number" class="form-control" max="100" min="" id="econ">
+            </div>
+
+            <div class="my-2">
+                <label for="">Further Math</label>
+                <input type="number" class="form-control" max="100" min="" id="fmath">
+            </div>
+
+            <div class="my-2">
+                <label for="">ICT</label>
+                <input type="number" class="form-control" max="100" min="" id="ict">
+            </div>
+
+            <div class="my-2">
+                <label for="">Yoruba</label>
+                <input type="number" class="form-control" max="100" min="" id="yor">
+            </div>
+
+            <div class="my-2">
+                <label for="">Physics</label>
+                <input type="number" class="form-control" max="100" min="" id="phy">
+            </div>
+
+            <div>
+                <button class="btn btn-primary d-block mx-auto mt-4 btn-lg" onclick="calc()">Show Results</button>
+            </div>
+
+   
+    </div>
+
+    <div class="result w-25 mx-auto my-auto" id="result">
+        <h1>Your total is: <span id="total"></span></h1>
+        <h1>Average is: <span id="avg"></span></h1>
+        
+
+
+    </div>
+
+    <script>
+      function calc(){
+            var maths = parseInt(document.getElementById("math").value);
+            var engs = parseInt(document.getElementById("eng").value);
+            var chems = parseInt(document.getElementById("chem").value);
+            var bios = parseInt(document.getElementById("bio").value);
+            var agrics = parseInt(document.getElementById("agric").value);
+            var econs = parseInt(document.getElementById("econ").value);
+            var fmaths = parseInt(document.getElementById("fmath").value);
+            var icts = parseInt(document.getElementById("ict").value);
+            var yors = parseInt(document.getElementById("yor").value);
+            var phys = parseInt(document.getElementById("phy").value);
+
+
+            var total = maths + engs + chems + bios + agrics + econs + fmaths + icts + yors + phys;
+            var average = total/10;
+
+            document.getElementById("result").style.display = 'block'
+            document.getElementById("total").innerHTML = total;
+            document.getElementById("avg").innerHTML = average;
+        
+        }
+    </script>
+</body>
+</html>

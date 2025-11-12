@@ -1,0 +1,117 @@
+.org{
+color: orangered;
+}
+
+.navbar{
+    color: white;
+}
+
+.btn-nav{
+    background-color: orangered !important;
+    color: white !important;
+}
+
+.srch{
+    border:1px solid orangered;
+    border-radius: 5px;
+    background-color: transparent;
+    color: white    ;
+
+}
+
+.srch:focus{        
+    border:1px solid orangered;
+    outline: none;
+
+}
+
+body{
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url(background.png) ;
+    color: white !important;
+    
+}
+a{
+    color: white !important;
+    transition: transform 0.5s !important;
+    /* transition-timing-function: 1s ease; */
+
+
+}
+a:hover{
+    color: orangered !important;
+    transform: translate(0px,-8px);
+    
+}
+.dev{
+    color: orangered;
+    display: block;
+    font-size: 4rem;
+
+}
+.web{
+    font-size: 3rem;
+}
+.web-cnt{
+    line-height: 35px;
+}
+
+.join-btn{
+    background-color: orangered;
+    padding: 10px 50px;
+    border-radius: 10px;
+    border-style: none;
+
+}
+
+.row{
+    margin-top: 100px !important;
+}
+
+.form{
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 15px;
+    
+}
+
+.login{
+    background-color: rgba(255, 255, 255, 0.899);
+    text-align: center;
+    color: orangered;
+    padding: 6px;
+    width: 90%;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+form input{
+    background-color: transparent;
+    border: 0;
+    border-bottom: 1px solid orangered;
+    color: white;
+    padding: 10px 0;
+    text-align: left;
+    width: 90%;
+    margin: 10px;
+    outline: none;
+    
+}
+.btn-login{
+    background-color: orangered;
+    text-align: center;
+    color: white;
+    padding: 6px;
+    width: 90%;
+    margin: 10px auto;
+    border-radius: 10px;
+}
+
+.logo a{
+    font-size: 1.5em;
+    transition: 0.3s ease;
+    
+}
+
+.logo a:hover{
+    color: orangered !important;
+    transform: translate(0px,-8px);
+}
+

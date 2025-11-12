@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascripPractice</title>
+</head>
+<body>
+<h1 id="welcome">Welcome User</h1>
+<div>
+    <form action="#">
+        <div>
+            <input type="text" name="" id="name" placeholder="what is your name">
+        </div>
+
+        <div>
+           <input type="text" name="" id="phonenumb" placeholder="Phone number"> 
+        </div>
+        <div>
+            <button onclick="generate()">Generate Password</button>
+        </div>
+
+        <div>
+            <input type="text" name="" id="password" placeholder="copy the unique password generated" disabled>
+        </div>
+    
+    </form>
+</div>
+
+<script>
+    // GENERATING PASSWORD
+function generate(){
+var username = document.getElementById("name").value
+var phonenumb = document.getElementById("phonenumb").value
+var password = document.getElementById("password")
+var welcome = document.getElementById("welcome")
+
+welcome.innerHTML = "Welcome " + username
+
+
+let gname = username.slice(0,5)
+let gnum = phonenumb.substr(7);
+let gpassword = gname + gnum
+
+password.value = gpassword
+
+}
+
+</script>
+
+
+
+<!-- <script src="script.js"> </script> -->
+</body>
+</html>

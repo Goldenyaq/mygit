@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="Javascript" href="script.js">
+    <link rel="stylesheet" href="bootstrap-5.3.7-dist/css/bootstrap.css">
+    <link rel="stylesheet" href="bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="fontawesome/css/all.css">
+
+</head>
+
+<!-- my Nav Section where menus align right -->
+<!-- <nav>
+     <i>EDUCATION</i>
+        <a href="#">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">SERVICES</a>
+        <a href="#">COURSES</a>
+        <a href="#">CONTACT</a>
+    </nav>
+    <! End of Nav Section -->
+
+<body>
+    <!-- HERO SECTION -->
+    <section class="header">
+        <!-- nav -->
+        <nav>
+            <a href="index.html"><img src=""></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="">HOME</a></li>
+                    <li><a href="">ABOUT US</a></li>
+                    <li><a href="">COURSES</a></li>
+                    <li><a href="">BLOG</a></li>
+                    <li><a href="">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <!-- end of nav -->
+
+
+        <div class="text-area">
+            <h1>University Of Ibadan</h1>
+            <p>Making website is now one of the easiest thing in the world. You just need to learn HTML, CSS,<br>
+                Javascript and yiu are good to good
+            </p>
+
+            <a href="" class="hero-btn">Visit To Know More</a>
+
+        </div>
+
+    </section>
+<!-- END OF HERO SECTION -->
+
+
+    <script>
+        // <!-- JAVASCRIPT FOR TOGGLE MENU -->
+        var navLinks = document.getElementById("navLinks")
+
+        function showMenu() {
+            navLinks.style.right = "0";
+        }
+
+        function hideMenu() {
+            navLinks.style.right = "-200px";
+        }
+    </script>
+
+
+
+
+
+<!-- COURSE SECTION -->
+
+ <section class="course">
+    <h1>Couses We Offer</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+
+    <div class="row">
+        <div class="course-col">
+            <h3>Intermediate</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Sapiente et iure quos commodi porro officia dicta fugit. 
+             Neque sapiente dolorum eius nemo ad libero beatae rem officiis quam similique? Non!
+            </p>
+        </div>
+
+        <div class="course-col">
+            <h3>Degree</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Sapiente et iure quos commodi porro officia dicta fugit. 
+             Neque sapiente dolorum eius nemo ad libero beatae rem officiis quam similique? Non!
+            </p>
+        </div>
+
+        <div class="course-col">
+            <h3>Post Graduation</h3>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+             Sapiente et iure quos commodi porro officia dicta fugit. 
+             Neque sapiente dolorum eius nemo ad libero beatae rem officiis quam similique? Non!
+            </p>
+        </div>
+
+    </div>
+
+ </section>
+
+ <!-- END OF COURSE SECTION -->
+
+
+
+<!-- CAMPUS SECTION -->
+ <section class="campus">
+    <h1>Our Global Campus</h1>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+
+    <div class="row">
+
+        <div class="campus-col">
+            <img src="images/background.png">
+            <div class="layer">
+                <h3>LONDON</h3>
+            </div>
+        </div>
+
+        <div class="campus-col">
+            <img src="images/reservoir-50681.jpg">
+            <div class="layer">
+                <h3>NEW YORK</h3>
+            </div>
+        </div>
+
+        <div class="campus-col">
+            <img src="images/background.png">
+            <div class="layer">
+                <h3>WASHINGTON</h3>
+            </div>
+        </div>
+
+    </div>
+
+ </section>
+<!-- END OF CAMPUS SECTION -->
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

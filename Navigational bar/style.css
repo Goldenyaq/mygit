@@ -1,0 +1,27 @@
+body{
+    display:flex;
+}
+
+ul{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+li{
+    padding: 4px;
+}
+
+nav{
+    background-color:maroon ;
+    width: 20%;
+    height: 725px;
+    overflow: auto;
+}
+div{
+    margin: auto;
+}
+
